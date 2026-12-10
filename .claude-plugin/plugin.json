@@ -1,0 +1,22 @@
+{
+  "name": "automations-app-email-marketing-skills",
+  "displayName": "Automations.app Email Marketing Skills",
+  "version": "1.0.0",
+  "description": "Plan email campaigns, design lifecycle automations, define audience segments, and improve signup flows with 21 email marketing skills. Planning and drafting work without connecting an account.",
+  "author": {
+    "name": "Poptin",
+    "url": "https://www.poptin.com/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/email-marketing-skills",
+  "license": "MIT",
+  "keywords": [
+    "email-marketing",
+    "automations",
+    "campaigns",
+    "segmentation",
+    "lead-capture"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://automations.app/skills/"
+}
