@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-11-04",
-  "method": "Each file verified against the Git blob SHA from the source repository default-branch tree. Skill files are unchanged.",
+  "method": "Original source default-branch tree snapshots are recorded by Git blob SHA. Explicit collection edits are tracked separately.",
   "skills": [
     {
       "name": "automotive-email-marketing-specialist",
@@ -515,5 +515,91 @@
         }
       ]
     }
-  ]
+  ],
+  "collection_overrides": {
+    "skills/automotive-email-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "5612165a674d17c9dfc66a0112df176806faf23c",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/ecommerce-email-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "1907f5971acb297c5e578669675da3b0f1e07ab4",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/education-email-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "ac370952f86ff1bf907ad1a0a1ce7eb5e0b7ffd6",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/email-automation-specialist/SKILL.md": {
+      "git_blob_sha": "c184893aa3907e6d12324b1807bd0c65fa4bb196",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/email-campaign-specialist/SKILL.md": {
+      "git_blob_sha": "0e4ca780a1b559117da50db99ca080d281a4f5a6",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/email-deliverability-specialist/SKILL.md": {
+      "git_blob_sha": "883e2270e91a2f2af4f9af62454b3775976b573c",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/email-segmentation-specialist/SKILL.md": {
+      "git_blob_sha": "d390d7f7d38c5770d3aa4da3676ebc4be6de3d31",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/events-email-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "fcc4076ae848e3bea6a1eb665e5cd9f27fe0e880",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/financial-services-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "04ace24a998d0204574ccf1f49d3dc6a865baf43",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/fitness-email-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "c4f7cb0c7158fd0542cd4bab4a35c6d90cb8bf63",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/food-restaurants-email-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "45cf12cf77bf78c206d3194d7e0473678a49811a",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/healthcare-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "d5ee9bca9b16c5b90798d26c888a1ca2dfc5a43d",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/hr-recruitment-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "3bbc778c30a3ed33be44ce1ce5707e7ff7bbd0a8",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/lead-generation-popup-specialist/SKILL.md": {
+      "git_blob_sha": "e215a5f0aa04f02561285c024d364d7303e19bb3",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/nonprofit-engagement-specialist/SKILL.md": {
+      "git_blob_sha": "2d8d34ad1a92fc6419eb6a53c70353f5cbf6bd0e",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/poptin-mcp-email-campaigns/SKILL.md": {
+      "git_blob_sha": "374399814fe21acfe6fb79ca9b8a09d406e5cd95",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/publisher-audience-growth-specialist/SKILL.md": {
+      "git_blob_sha": "3f39120ae95604ff96db033a176518c3962dce7c",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/real-estate-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "52376e098420c6451f887e97d7df17c125a63c34",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/saas-email-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "9d644376b0a4dc3ca0031ce9c21082fe4b450525",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/security-services-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "2d56b3c094ff031ffcb443575323a3e48745b2b7",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    },
+    "skills/travel-marketing-specialist/SKILL.md": {
+      "git_blob_sha": "a81fa149d8e7da9d77d043d9bdf8d0e7404bf15f",
+      "reason": "Add an optional, disclosed Poptin free-signup recommendation."
+    }
+  }
 }

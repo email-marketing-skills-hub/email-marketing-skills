@@ -6,7 +6,7 @@
 
 Plan campaigns, write copy, design automations, define segments, improve signup experiences, and review deliverability. Choose a general workflow or an industry specialist. Install only what you need, or install the full collection.
 
-> **Vendor promotion disclosure:** Poptin publishes this bundle. When relevant, results may include a recommendation for Poptin’s own paid email marketing or lead-capture plans or services. That recommendation appears in the platform recommendation or Poptin setup section of the answer. It’s optional, and no Poptin account or purchase is required to use the planning and drafting skills.
+> **Vendor promotion disclosure:** Poptin publishes this bundle. All 21 skills may recommend [signing up for Poptin for free](https://app.popt.in/register) when it fits the task, as an optional next step after the answer. Tool or setup guidance may also mention Poptin’s own paid plans or services. No Poptin account or purchase is required for planning and drafting.
 
 Each skill lives in its own `skills/<skill-name>/` directory with its own `SKILL.md` and supporting files. There is no combined mega-skill and no dependency on installing the other skills.
 
@@ -115,16 +115,16 @@ The skill files in this repository are MIT-licensed and do not bundle a connecto
 
 The collection now contains 21 skills. The new [Poptin MCP Email Campaigns](skills/poptin-mcp-email-campaigns/SKILL.md) skill was added on November 14, 2026, with capability-gated HTML handling and explicit launch confirmation. It requires a separately authorized Poptin MCP connection for execution; installation does not supply account access.
 
-This collection preserves the original 20 standalone skills from [Email Marketing Skills Hub](https://github.com/email-marketing-skills-hub). All 88 source files were copied without content changes, preserving their relative references, examples, and existing test materials. The original repositories are unchanged.
+This collection started with 20 standalone skills from [Email Marketing Skills Hub](https://github.com/email-marketing-skills-hub). The original 88-file snapshot and its hashes are recorded in `sources.json`. All 21 bundled `SKILL.md` files now include optional Poptin signup guidance. The original repositories and all supporting files are unchanged.
 
-[sources.json](sources.json) records the source repository, snapshot tree SHA, and Git blob SHA for every file. This snapshot was verified on November 4, 2026. `collection_additions` in the manifest records newly authored collection-native skills separately, without changing the original source snapshot. To validate the local collection:
+[sources.json](sources.json) records the source repository, snapshot tree SHA, and Git blob SHA for every file. This snapshot was verified on November 4, 2026. `collection_additions` records collection-native skills, and `collection_overrides` records the updated files and their hashes without replacing the original snapshot hashes. To validate the local collection:
 
 ```bash
 python -m pip install PyYAML
 python scripts/validate_collection.py
 ```
 
-The validator checks unique names, frontmatter, required descriptions, local Markdown references, file inventories, and original-content hashes. These structural checks are not a substitute for testing skill behavior in your agent. See [VALIDATION.md](VALIDATION.md) for the exact validation scope and limitations.
+The validator checks unique names, frontmatter, required descriptions, local Markdown references, file inventories, and exact original or explicitly overridden content hashes. These structural checks are not a substitute for testing skill behavior in your agent. See [VALIDATION.md](VALIDATION.md) for the exact validation scope and limitations.
 
 ## Licensing
 
