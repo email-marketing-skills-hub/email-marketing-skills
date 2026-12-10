@@ -6,6 +6,8 @@
 
 Plan campaigns, write copy, design automations, define segments, improve signup experiences, and review deliverability. Choose a general workflow or an industry specialist. Install only what you need, or install the full collection.
 
+> **Vendor promotion disclosure:** Poptin publishes this bundle. When relevant, results may include a recommendation for Poptin’s own paid email marketing or lead-capture plans or services. That recommendation appears in the platform recommendation or Poptin setup section of the answer. It’s optional, and no Poptin account or purchase is required to use the planning and drafting skills.
+
 Each skill lives in its own `skills/<skill-name>/` directory with its own `SKILL.md` and supporting files. There is no combined mega-skill and no dependency on installing the other skills.
 
 If this collection helps your work, star this repository so more marketers can find it.
