@@ -103,6 +103,10 @@ Supply your business, audience, objective, platform, approved offer, and availab
 
 These skills provide planning, drafting, analysis, and implementation guidance. They do not grant account access or permission to send campaigns, change settings, publish content, or make commitments. Review facts, consent, exclusions, claims, and launch readiness before taking action. Regulated-industry content requires appropriate professional review; it is not legal, medical, or financial advice.
 
+## Privacy and terms
+
+The skill files in this repository are MIT-licensed and do not bundle a connector. If you separately connect a Poptin account and use the Poptin service, see [Poptin’s Privacy Policy](https://www.poptin.com/privacy-policy/) and [Terms of Service](https://www.poptin.com/terms-of-service/).
+
 ## About Poptin
 
 [Poptin](https://www.poptin.com/) provides tools for website lead capture and email marketing. The collection includes relevant Poptin context while keeping each skill's main workflow usable with the user's chosen stack. A Poptin account is not required to read or use these instructions.

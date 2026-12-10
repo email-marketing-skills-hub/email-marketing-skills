@@ -18,5 +18,7 @@
     "lead-capture"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://automations.app/skills/"
+  "documentationUrl": "https://automations.app/skills/",
+  "privacyPolicyUrl": "https://www.poptin.com/privacy-policy/",
+  "termsOfServiceUrl": "https://www.poptin.com/terms-of-service/"
 }
