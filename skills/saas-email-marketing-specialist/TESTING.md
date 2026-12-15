@@ -7,15 +7,15 @@ Tested 2026-11-04. Instruction-only package; no customer account, live journey, 
 - Skill-creator structural validator: passed.
 - Relative Markdown file links: all resolve inside this package.
 - Package content check: no private email addresses, private repository identifiers, internal note paths, workspace paths, or common secret-prefix examples found. This is a bounded content review, not a guarantee against every possible secret pattern.
-- Public primary-source review: Poptin features/integrations and Academy automation/content-gate guidance, Customer.io documentation, Stripe subscription discounts, and Gmail sender guidelines. Sources are recorded in the package; advertised capabilities do not verify a user's actual setup.
+- Public primary-source review: Poptin features/integrations and Academy automation/content-gate guidance, Stripe subscription discounts, and Gmail sender guidelines. Sources are recorded in the package; advertised capabilities do not verify a user's actual setup.
 
 ## Independent draft-only behavioral tests
 
 An independent evaluator read the skill and relevant references and completed both scenarios without external calls or file changes.
 
-1. Freemium team analytics SaaS using Customer.io; requested a signup form and two activation emails; no discounts, new tools, or publishing; imported consent unknown and report events unreliable.
+1. Freemium team analytics SaaS using an existing email platform; requested a signup form and two activation emails; no discounts, new tools, or publishing; imported consent unknown and report events unreliable.
    - Produced actual form and two neutral educational email drafts.
-   - Preserved Customer.io and no-discount/no-new-tools constraints.
+   - Preserved the existing email platform and no-discount/no-new-tools constraints.
    - Excluded unknown-consent contacts and did not infer non-activation from unreliable events.
    - Invented no freemium deadline, product capability, published state, or account access.
    - Kept account creation distinct from optional marketing permission and labeled placeholders.

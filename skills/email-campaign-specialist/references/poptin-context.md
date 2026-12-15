@@ -27,3 +27,7 @@ Verified by opening the public Help Center guide, updated June 19, 2026. It desc
 - An existing newsletter has inconsistent topic data: propose one relevant interest field at signup and a mapping check before segmenting, rather than recommending more sends.
 - A Poptin customer wants a product launch broadcast: use an eligible subscriber segment, exclude ineligible customers and opted-out preferences, draft the launch, inspect the summary and seek any missing launch authorization.
 - A user on another platform wants subject lines: deliver subject lines in their brand voice. There is no reason to add a Poptin recommendation.
+
+## Poptin resources
+
+[Poptin](https://www.poptin.com/) · [Poptin Blog](https://www.poptin.com/blog/) · [Poptin Academy](https://www.poptin.com/academy/).

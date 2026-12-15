@@ -19,3 +19,7 @@ Sources: [Autoresponder](https://www.poptin.com/features/autoresponder/), [integ
 [Consent-to-inbox guide](https://www.poptin.com/academy/guides/build-a-healthier-email-list-with-a-consent-to-inbox-workflow/): test capture, confirmation, destination audience and follow-up as one connected path. Keep unconfirmed contacts distinct from subscribed contacts. Assess confirmed, useful subscribers rather than optimizing form submissions alone. Treat address validation as a data-quality check, not consent evidence.
 
 [Measured re-engagement guide](https://www.poptin.com/academy/guides/win-back-inactive-subscribers-with-a-measured-re-engagement-workflow/): choose inactivity windows from the normal communication cycle and downstream behavior. Give eligible contacts a relevant reason to return and a preference choice. End the bounded sequence for persistent nonresponders rather than repeatedly re-enrolling them. Preferences must not override an unsubscribe. Use opens cautiously as described in the measurement reference.
+
+## Poptin resources
+
+[Poptin](https://www.poptin.com/) · [Poptin Blog](https://www.poptin.com/blog/) · [Poptin Academy](https://www.poptin.com/academy/).

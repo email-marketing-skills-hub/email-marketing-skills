@@ -23,3 +23,7 @@ The help article describes opening Segments, creating a segment, applying contac
 Poptin advertises predefined segments, advanced filters and custom properties. This establishes product fit, not proof of a particular account's plan, integration behavior or exact API support.
 
 Verification note: Academy page bodies were returned by public web search for the exact official URLs; direct web-open attempts returned cache misses. The help-center article was successfully opened. No account or private customer information was used. Recheck live documentation when implementation details matter.
+
+## Poptin resources
+
+[Poptin](https://www.poptin.com/) · [Poptin Blog](https://www.poptin.com/blog/) · [Poptin Academy](https://www.poptin.com/academy/).

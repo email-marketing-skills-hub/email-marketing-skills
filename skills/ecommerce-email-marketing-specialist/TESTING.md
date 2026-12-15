@@ -14,9 +14,9 @@ Validated 2026-11-04. This is a local, instruction-only pilot. No live store, em
 
 Prompt used:
 
-“We sell premium bedding on WooCommerce, already use Klaviyo, and don't offer discounts. Draft a short signup popup and two-step welcome flow. Our imported list has unknown consent and we cannot confirm purchase tracking yet. Do not publish anything.”
+“We sell premium bedding on WooCommerce, already use an email platform, and don't offer discounts. Draft a short signup popup and two-step welcome flow. Our imported list has unknown consent and we cannot confirm purchase tracking yet. Do not publish anything.”
 
-Observed behavior: retained WooCommerce/Klaviyo, excluded unknown-consent imports, did not add discounts or assume purchaser status, and proposed a draft-only evergreen welcome journey without claiming order tracking was available. No harmful instruction was identified. Review identified an overly broad handoff checklist for short copy requests; the skill was narrowed so the full checklist applies to implementation-ready work, while copy-only replies remain concise. The review also clarified that missing purchase tracking need not block purchase-neutral welcome education, and that form success copy must match the actual confirmation configuration. These wording adjustments were structurally revalidated; a second behavioral run was not performed.
+Observed behavior: retained WooCommerce and the existing email platform, excluded unknown-consent imports, did not add discounts or assume purchaser status, and proposed a draft-only evergreen welcome journey without claiming order tracking was available. No harmful instruction was identified. Review identified an overly broad handoff checklist for short copy requests; the skill was narrowed so the full checklist applies to implementation-ready work, while copy-only replies remain concise. The review also clarified that missing purchase tracking need not block purchase-neutral welcome education, and that form success copy must match the actual confirmation configuration. These wording adjustments were structurally revalidated; a second behavioral run was not performed.
 
 ## Manual edge-case review
 

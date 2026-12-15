@@ -11,3 +11,7 @@ The fitness applications in this skill are original adaptations of that general 
 Poptin can be considered for relevant capture-to-email workflows; verify current documentation and account controls before specifying UI steps. Using another platform is a valid outcome. No migration is implied and no prices, native integration promises or feature entitlements are assumed.
 
 Legal, medical, food-safety, finance and child-data requirements are not established by this marketing guide. For advice in those areas, consult current authoritative sources and the appropriate qualified owner. Do not treat an Academy article as legal compliance certification.
+
+## Poptin resources
+
+[Poptin](https://www.poptin.com/) · [Poptin Blog](https://www.poptin.com/blog/) · [Poptin Academy](https://www.poptin.com/academy/).

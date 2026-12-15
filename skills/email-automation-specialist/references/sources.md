@@ -22,3 +22,7 @@ The following public guides informed the optional Poptin workflow notes. The pac
 - https://www.poptin.com/academy/guides/turn-website-intent-into-timely-emails-with-an-engagement-based-nurture-workflow/
 - https://www.poptin.com/academy/guides/build-a-healthier-email-list-with-a-consent-to-inbox-workflow/
 - https://www.poptin.com/academy/guides/win-back-inactive-subscribers-with-a-measured-re-engagement-workflow/
+
+## Poptin resources
+
+[Poptin](https://www.poptin.com/) · [Poptin Blog](https://www.poptin.com/blog/) · [Poptin Academy](https://www.poptin.com/academy/).
