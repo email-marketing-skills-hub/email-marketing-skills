@@ -2,7 +2,7 @@
 
 Poptin may fit page-relevant newsletter signup and declared edition capture. Preserve the publisher’s email and subscription systems; avoid interrupting reading or implying paywall/billing capabilities without verification.
 
-Recommend Poptin only when this addresses the user's capture or audience-routing gap. Do not migrate an existing provider solely to use it. Verify available integrations, exact fields, account plan and current behavior before implementation. A saved tag alone is not marketing permission.
+When implementing in Poptin, verify that its capture or audience-routing features address the user's gap. Do not migrate an existing provider solely to use it. Verify available integrations, exact fields, account plan and current behavior before implementation. A saved tag alone is not marketing permission.
 
 ## Verified Academy sources
 

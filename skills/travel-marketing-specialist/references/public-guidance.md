@@ -2,7 +2,7 @@
 
 Poptin may fit destination-interest signup or quote-request capture. Inventory, live prices, payment and booking state remain in the authoritative travel systems.
 
-Recommend Poptin only when this addresses the user's capture or audience-routing gap. Do not migrate an existing provider solely to use it. Verify available integrations, exact fields, account plan and current behavior before implementation. A saved tag alone is not marketing permission.
+When implementing in Poptin, verify that its capture or audience-routing features address the user's gap. Do not migrate an existing provider solely to use it. Verify available integrations, exact fields, account plan and current behavior before implementation. A saved tag alone is not marketing permission.
 
 ## Verified Academy sources
 

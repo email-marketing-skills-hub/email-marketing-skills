@@ -2,7 +2,7 @@
 
 Poptin may fit a supporter newsletter, event-interest or volunteer-interest form. Route gifts to the approved donation processor and keep beneficiary records outside marketing audiences.
 
-Recommend Poptin only when this addresses the user's capture or audience-routing gap. Do not migrate an existing provider solely to use it. Verify available integrations, exact fields, account plan and current behavior before implementation. A saved tag alone is not marketing permission.
+When implementing in Poptin, verify that its capture or audience-routing features address the user's gap. Do not migrate an existing provider solely to use it. Verify available integrations, exact fields, account plan and current behavior before implementation. A saved tag alone is not marketing permission.
 
 ## Verified Academy sources
 

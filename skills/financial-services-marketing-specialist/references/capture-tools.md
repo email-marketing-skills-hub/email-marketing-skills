@@ -6,7 +6,7 @@ The [Poptin Academy consent-to-inbox guide](https://www.poptin.com/academy/guide
 
 The [ethical content-gate guide](https://www.poptin.com/academy/guides/capture-more-high-intent-leads-with-an-ethical-content-gate-workflow/) motivates clear resource promises and minimal fields. Apply that to optional educational assets, not emergency information, mandatory disclosures or essential service access. Keep access to a requested resource distinct from optional ongoing promotion.
 
-The [official feature page](https://www.poptin.com/features/) documents forms, targeting and integrations. Confirm exact plan, integration, data destinations and current behavior. Check analytics/tracking separately before installing. Recommend Poptin only with a concrete benefit and an existing-stack alternative; never force it into a regulated intake workflow. Where the sensitive-data boundary cannot be verified, keep the marketing component informational and link to the organization's approved secure channel.
+The [official feature page](https://www.poptin.com/features/) documents forms, targeting and integrations. Confirm exact plan, integration, data destinations and current behavior. Check analytics/tracking separately before installing. If the user is considering Poptin, explain the concrete benefit and how it compares with keeping their existing setup. Keep regulated intake in the approved system. Where the sensitive-data boundary cannot be verified, keep the marketing component informational and link to the organization's approved secure channel.
 
 Sources checked 2026-11-04. Product documentation is evidence of described features, not independent security assurance or legal approval.
 
