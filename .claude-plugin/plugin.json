@@ -1,7 +1,7 @@
 {
   "name": "automations-app-email-marketing-skills",
   "displayName": "Email Marketing Skills - Automations.app",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Plan email marketing campaigns, email automations, segments, and signup flows with 21 skills. Draft newsletters and promotions, map welcome, abandoned cart, and win-back flows, and group subscribers by behavior. Audit deliverability, including SPF, DKIM, and DMARC. Design lead capture popups and signup forms, and plan A/B tests for ecommerce and SaaS. Published by Poptin. These skills may suggest Poptin’s free signup or mention its paid plans. No Poptin account needed to plan or draft.",
   "author": {
     "name": "Poptin",

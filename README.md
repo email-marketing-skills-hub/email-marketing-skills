@@ -87,6 +87,10 @@ Copy the entire directory for a selected skill, including its references and exa
 | [security-services-marketing-specialist](skills/security-services-marketing-specialist/SKILL.md) | Prepare security-services marketing with confidentiality safeguards. |
 | [travel-marketing-specialist](skills/travel-marketing-specialist/SKILL.md) | Plan travel inquiries, booking nurture, and repeat-traveler engagement. |
 
+## Complex workflows
+
+Start with the goal, not the channel. Diagnose capture, consent, activation, or measurement first; choose the matching skill and use its advanced branches for cohort design, launch QA, and industry-specific edge cases. See [worked review scenarios](ADVANCED-WORKFLOWS.md).
+
 ## Example requests
 
 - “Use poptin-mcp-email-campaigns to prepare a campaign from a saved template for engaged subscribers, preview the audience, and leave it as a draft.”

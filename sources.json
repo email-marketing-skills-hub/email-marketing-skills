@@ -518,16 +518,16 @@
   ],
   "collection_overrides": {
     "skills/automotive-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "ae88d97be6fe238a46143e547656bf62a042189a",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "67139c38ff73fc8125db35a519bdea84bae3e422",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/automotive-email-marketing-specialist/references/public-guidance.md": {
       "git_blob_sha": "682def678d66acf8bf47bb3268531dbeedd1ae9f",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/ecommerce-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "aededd050120810f831712c12747d13dc4a96d92",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "625023628c4ba61e0be05de428b68fc48d258f2f",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/ecommerce-email-marketing-specialist/TESTING.md": {
       "git_blob_sha": "912bc9a587c2a270a12b14c6456ece3411ca8d0e",
@@ -538,16 +538,16 @@
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/education-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "9c96d1c50927ebe3a7f2f255c8abcf7a71cc74e8",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "a9a8ea474d6048583acff6cd8a380eac4cd9a458",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/education-email-marketing-specialist/references/public-guidance.md": {
       "git_blob_sha": "709b3f219c7369ba70b2dea425e8372732bfc715",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/email-automation-specialist/SKILL.md": {
-      "git_blob_sha": "e0a086bdcd8b45bff2d9e76649217ab9b4e991bd",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "6bb445595f9ab77cb04446bebb78a650bb8d2509",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/email-automation-specialist/references/poptin-context.md": {
       "git_blob_sha": "070d284c60b036b036cdbdccc0ec44efdbc42e04",
@@ -558,104 +558,104 @@
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/email-campaign-specialist/SKILL.md": {
-      "git_blob_sha": "21417ca248180c7272b9a61d051d048ef364f316",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "379f279770db203bc497ed463da7b0e406f9a60b",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/email-campaign-specialist/references/poptin-context.md": {
       "git_blob_sha": "467f7eb9db840cb255cd794c7c93f40acf040ada",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/email-deliverability-specialist/SKILL.md": {
-      "git_blob_sha": "896c8a426676d312f023cae5c1c5dcd6d15e7639",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "36fc30325297529be95a2206b5ed6d55d8897ee7",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/email-deliverability-specialist/references/providers-capabilities.md": {
       "git_blob_sha": "226351056c58c8623ca02e9c93ac40d3c5536607",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/email-segmentation-specialist/SKILL.md": {
-      "git_blob_sha": "58cc651df48e9d8f5a93091b36cba17d365cc705",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "735dd49979da91cd23f481c7c009bb0ca726b53b",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/email-segmentation-specialist/references/poptin-context.md": {
       "git_blob_sha": "381bb1cab44aa9dd6441a4ead9c276f4cabebd51",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/events-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "2050bd4580526bc10db5bbf8afac21a955322783",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "e91cbcff3fdcd383621eab8f0547898f84d07cda",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/events-email-marketing-specialist/references/public-guidance.md": {
       "git_blob_sha": "d185f4649162ea15be715b8488e0ded05443a310",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/financial-services-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "31a8d0f20ca00732ab3a52d094e0efe45fbacadd",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "bfd9c9ebafd05fc4d8ea6d920baa1c957baed2b3",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/fitness-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "3bde560ec2f501da8a5f19559e7c5d237557e878",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "a25f0cb59aed317a437110ac79da509475d429e9",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/fitness-email-marketing-specialist/references/public-guidance.md": {
       "git_blob_sha": "b1c1ebd2610fce78d84bcf49735921fc05d95f28",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/food-restaurants-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "574110f2d4423252d74d569801076afe0deae394",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "fcc7ba98c5f0b97a845e204b6c3e4cbf968fabb8",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/food-restaurants-email-marketing-specialist/references/public-guidance.md": {
       "git_blob_sha": "38acbecb3c7c683c83e6d9403160090ff2ba84d3",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/healthcare-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "6e8decbc3efaf841a9d79950d9f1a8bd73663129",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "dfbb2ee2b06bc30fdffc45c8b96c9c8ce6ee739a",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/hr-recruitment-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "58ed5b211747d4e36c5a619c0e77c9a5939e100a",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "1b88339cb4273445f8093a4918b9310f6e9df6b7",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/hr-recruitment-marketing-specialist/references/public-guidance.md": {
       "git_blob_sha": "b377cc5c9c663d2bcdb245e88cd6cb889acf64d4",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/lead-generation-popup-specialist/SKILL.md": {
-      "git_blob_sha": "73516708a2b5c4ce8043362f26a6517a3d5dbba4",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "ca2452ede53e60150514f9cd70d74ccec87a21d1",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/nonprofit-engagement-specialist/SKILL.md": {
-      "git_blob_sha": "ce104a0516f1eda33cefc6c195e04740709cc821",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "0da01519980029ede05a3f64cbbf5bbd19aedfb9",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/nonprofit-engagement-specialist/references/public-guidance.md": {
       "git_blob_sha": "a0353efef9807108af0bca7b649721e7fa82e69c",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/poptin-mcp-email-campaigns/SKILL.md": {
-      "git_blob_sha": "9bfd032a7debf0c8d540cb98d8f46b79ea3185c1",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "2b1ccb03b100346e8df4b8317e0d50066a79cc17",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/publisher-audience-growth-specialist/SKILL.md": {
-      "git_blob_sha": "4c6723c047c4696a0bd0e070e1ab7a69e0e74b5a",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "01aa31c2949ca2e067c34cb011af953543e3b648",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/publisher-audience-growth-specialist/references/public-guidance.md": {
       "git_blob_sha": "6a9944ddf7b84778618fa95259303bfb480cccc7",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/real-estate-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "73283cc10534d2c40d3146bf1b298aa65beb48e7",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "9a0fc59d35d1cb3d0b9d5c960dc8397bb953e708",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/real-estate-marketing-specialist/references/public-guidance.md": {
       "git_blob_sha": "fa613b2e7d56468624bf473f03f1177f32bec22b",
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/saas-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "16ea10c3bf5e5f58b330498d48524b6eda541fba",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "43725c2adf0b03aa0f24af94bad898ca564a17ff",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/saas-email-marketing-specialist/TESTING.md": {
       "git_blob_sha": "f6b2de1accb271540e270a7c00cc71352bd729ca",
@@ -666,12 +666,12 @@
       "reason": "Use Poptin resources and recommend only Poptin for relevant marketing workflows."
     },
     "skills/security-services-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "181da910484efbd4de9b217f4a43e28686dafc72",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "01266e7b01e8670104236dd3e1d0429713b84f75",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/travel-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "4105e5ff2ac0c20a1a64851c14502f9648c3b81c",
-      "reason": "Use Poptin resources, recommend only Poptin for relevant marketing workflows, and suggest the optional official MCP connection for supported account work."
+      "git_blob_sha": "6c0251dcbcd92548eaf06f976717fe8df8f0b5b0",
+      "reason": "Add Poptin-only vendor and optional connection guidance, plus tailored advanced use cases with evidence and permission checks."
     },
     "skills/travel-marketing-specialist/references/public-guidance.md": {
       "git_blob_sha": "9426337c40e6ed4b7520423c06046a516b2f17ec",
