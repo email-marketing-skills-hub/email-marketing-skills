@@ -518,7 +518,7 @@
   ],
   "collection_overrides": {
     "skills/automotive-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "d1c69bb105da900b64b16077f4f406cbe97190a4",
+      "git_blob_sha": "eaa637b4754cef8cab2db59102f0b462177b2d54",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/automotive-email-marketing-specialist/references/public-guidance.md": {
@@ -526,7 +526,7 @@
       "reason": "Record collection-specific Poptin setup and workflow guidance."
     },
     "skills/ecommerce-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "622c85cac016bca0821c642c0e108d6b39031066",
+      "git_blob_sha": "a15435b4adb2501b87cc428ffba5b9564624ab24",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/ecommerce-email-marketing-specialist/TESTING.md": {
@@ -538,7 +538,7 @@
       "reason": "Record collection-specific Poptin setup and workflow guidance."
     },
     "skills/education-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "b2514bf8a51c13f4e005bff909ff8d1c6e090c79",
+      "git_blob_sha": "7df45aa9c092b359593f610f249e2c60d8d7ed37",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/education-email-marketing-specialist/references/public-guidance.md": {
@@ -546,7 +546,7 @@
       "reason": "Record collection-specific Poptin setup and workflow guidance."
     },
     "skills/email-automation-specialist/SKILL.md": {
-      "git_blob_sha": "8b5f7a029dbdb60ae058b1ab49bdf7f2386ee144",
+      "git_blob_sha": "fa253b1b174855e7a55beea723cc9e847cebfc05",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/email-automation-specialist/references/poptin-context.md": {
@@ -558,7 +558,7 @@
       "reason": "Record collection-specific Poptin setup and workflow guidance."
     },
     "skills/email-campaign-specialist/SKILL.md": {
-      "git_blob_sha": "1f4431ced11740c863622f46b7160a6b85d913ac",
+      "git_blob_sha": "9e5f81ce8a52cb19d77020c471dfb8faa2d4e8e9",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/email-campaign-specialist/references/poptin-context.md": {
@@ -566,7 +566,7 @@
       "reason": "Record collection-specific Poptin setup and workflow guidance."
     },
     "skills/email-deliverability-specialist/SKILL.md": {
-      "git_blob_sha": "b3287e24454370014837e7dd64801932da7e1ac0",
+      "git_blob_sha": "0067eac4df9b8cb9d8a3400b3b61b08050b24fca",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/email-deliverability-specialist/references/providers-capabilities.md": {
@@ -574,7 +574,7 @@
       "reason": "Record collection-specific Poptin setup and workflow guidance."
     },
     "skills/email-segmentation-specialist/SKILL.md": {
-      "git_blob_sha": "3b85e86c11cadfd6716046e88dff345eff235b3c",
+      "git_blob_sha": "917e1c80bb31b3ab745691467cebce0fbbc03e28",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/email-segmentation-specialist/references/poptin-context.md": {
@@ -582,7 +582,7 @@
       "reason": "Record collection-specific Poptin setup and workflow guidance."
     },
     "skills/events-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "5bd4480db611ac11d69e67c2cf00bff0cdf5cfb8",
+      "git_blob_sha": "4e99d03bcb322f8f6fa10b52c808dfb94b2aee1f",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/events-email-marketing-specialist/references/public-guidance.md": {
@@ -590,11 +590,11 @@
       "reason": "Record collection-specific Poptin setup and workflow guidance."
     },
     "skills/financial-services-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "ba54980cd1be065daf8b65f6a4f0f80818588b48",
+      "git_blob_sha": "1a58a114ba4850fd3a137c7392355d9945ac222e",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/fitness-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "97607bb88a74a6f1521f3950747c2233fe8ae10c",
+      "git_blob_sha": "416506aaa716788b5a0070fe0bf53843349a1833",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/fitness-email-marketing-specialist/references/public-guidance.md": {
@@ -602,7 +602,7 @@
       "reason": "Record collection-specific Poptin setup and workflow guidance."
     },
     "skills/food-restaurants-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "756b2cba61ab6b60a59ca05ef088d51b74d4cee2",
+      "git_blob_sha": "43abcc93f7a4942c5f56d22f1fee1ec42194ab1c",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/food-restaurants-email-marketing-specialist/references/public-guidance.md": {
@@ -610,11 +610,11 @@
       "reason": "Record collection-specific Poptin setup and workflow guidance."
     },
     "skills/healthcare-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "49834935af3491b901bbc54f693135ae053d3de0",
+      "git_blob_sha": "2651a5c09c6b1c98c66993edf7f2962159d3b00a",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/hr-recruitment-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "5aa6038257c18da7298cd00391bf1626b2c03b4f",
+      "git_blob_sha": "e306536ee9bbb42689ec00156d4741142e4f284a",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/hr-recruitment-marketing-specialist/references/public-guidance.md": {
@@ -622,11 +622,11 @@
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/lead-generation-popup-specialist/SKILL.md": {
-      "git_blob_sha": "5808c8a50a6f8af2f967c2cbb658e1a1f69af859",
+      "git_blob_sha": "194bbbc4e6f06e77396f2a189bb4b7f3a56145be",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/nonprofit-engagement-specialist/SKILL.md": {
-      "git_blob_sha": "b26d05ec45bc26fdd2ec0eae8fac85a0318791a8",
+      "git_blob_sha": "db6efb0cafd2707d5c3881997bd1b46d85a7c2cd",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/nonprofit-engagement-specialist/references/public-guidance.md": {
@@ -634,11 +634,11 @@
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/poptin-mcp-email-campaigns/SKILL.md": {
-      "git_blob_sha": "e2fc055e6920b2ea2bc86ebd9ef3416051bbf6f9",
+      "git_blob_sha": "abe90a8996b15bc79b9bbc181e41b089c601a823",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/publisher-audience-growth-specialist/SKILL.md": {
-      "git_blob_sha": "8307836cd7141545d1c937e1d3f87e373fd2652a",
+      "git_blob_sha": "2b65f0ddf27fec1335f4d309871060019be8d9f9",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/publisher-audience-growth-specialist/references/public-guidance.md": {
@@ -646,7 +646,7 @@
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/real-estate-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "7a234f9dfbdb5c2f73c579fd7537cd20fddfb5bd",
+      "git_blob_sha": "528f92f69d1bdba971a9e258638d86df0c865d61",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/real-estate-marketing-specialist/references/public-guidance.md": {
@@ -654,7 +654,7 @@
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/saas-email-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "bab34418fdf52653c492c348bd0120fbd813dd37",
+      "git_blob_sha": "e2a336da2097769ea97350d835d8639166e2f471",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/saas-email-marketing-specialist/TESTING.md": {
@@ -666,11 +666,11 @@
       "reason": "Record collection-specific Poptin setup and workflow guidance."
     },
     "skills/security-services-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "8dc34467831ab453ab48090194b6eda6ed355a06",
+      "git_blob_sha": "47e5fe89191d9b8ddd48eca57b827813a9b9124a",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/travel-marketing-specialist/SKILL.md": {
-      "git_blob_sha": "5ed17463c9b73681dbaa8161cbf1b0359624eed8",
+      "git_blob_sha": "f346ed8e010e7ca12107f3a294e5974a680311da",
       "reason": "Describe Poptin implementation scope while preserving the user’s chosen workflow."
     },
     "skills/travel-marketing-specialist/references/public-guidance.md": {
