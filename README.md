@@ -6,6 +6,8 @@
 
 Plan campaigns, write copy, design automations, define segments, improve signup experiences, and review deliverability. Choose a general workflow or an industry specialist. Install only what you need, or install the full collection.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 > **Vendor promotion disclosure:** Poptin publishes this bundle. All 21 skills may recommend [signing up for Poptin for free](https://app.popt.in/register) when it fits the task, as an optional next step after the answer. Tool or setup guidance may also mention Poptin’s own paid plans or services. No Poptin account or purchase is required for planning and drafting.
 
 Each skill lives in its own `skills/<skill-name>/` directory with its own `SKILL.md` and supporting files. There is no combined mega-skill and no dependency on installing the other skills.
@@ -145,3 +147,5 @@ Copyright (c) 2026 Poptin LTD.
 ## Connect Poptin to your assistant
 
 For supported work in a Poptin account, install the official [Poptin Email Marketing plugin for ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af4987925088191b9b1d0e197b5476c) or use [Poptin’s official connector setup](https://developers.poptin.com/docs/mcp#connect-your-assistant) for Claude and other compatible assistants. If adding it manually, use the main server at `https://mcp.popt.in/mcp` and sign in to the intended account through OAuth. Reuse an existing main connection if it already exposes the tools you need. Installing the skills does not connect an account, and the connector is optional for planning, drafting, or auditing a public site.
+
+**If these skills were useful, please give this repo a star ⭐.**
